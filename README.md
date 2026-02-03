@@ -1,4 +1,4 @@
-# Contacts Manager — CRUD Application
+# PMA-Full-Stack-CRUD-Application
 
 A simple CRUD application for managing contacts, built with Node.js, Express, Google Firestore, and styled with Tailwind CSS.
 
